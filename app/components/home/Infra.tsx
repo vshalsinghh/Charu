@@ -11,17 +11,20 @@ export default function Infrastructure() {
     {
       title: "Advanced Systems",
       image: "/home/infra1.png",
-      alt: "Digital Printing Machine"
+      alt: "Digital Printing Machine",
+      icon: "/home/infra1_icon.svg"
     },
     {
       title: "Integrated Facilities",
       image: "/home/infra2.png",
-      alt: "Charu Factory Garment Production Floor"
+      alt: "Charu Factory Garment Production Floor",
+      icon: "/home/infra2_icon.svg"
     },
     {
       title: "Built for Scale",
       image: "/home/infra3.png",
-      alt: "Charu Factory Quality Check"
+      alt: "Charu Factory Quality Check",
+      icon: "/home/infra3_icon.svg"
     },
   ];
 
@@ -57,7 +60,13 @@ export default function Infrastructure() {
                 {/* Overlay Card */}
                 <div className="absolute inset-0 flex flex-col justify-center items-center">
                   <div className="bg-white/80 backdrop-blur-md p-4 rounded-xl text-center opacity-90">
-                    <div className="text-2xl mb-2">⚙️</div>
+                    <div className="text-2xl mb-2 flex justify-center items-center">
+                      <img 
+                        src={item.icon}
+                        alt="icon"
+                        className="h-[50px] mx-auto"
+                      />
+                    </div>
                     <p className="font-medium">{item.title}</p>
                   </div>
                 </div>
